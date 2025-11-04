@@ -70,7 +70,7 @@ body{
     margin: 0;
     font-size: 25px;
     font-weight: 600;
-    background: linear-gradient(to right,#e9d207 , rgb(9, 234, 241), rgba(100, 243, 4, 0.801), rgb(242, 243, 242),blue ,purple);
+    background: linear-gradient(to right,#e9d207 , rgb(9, 234, 241), rgba(99, 243, 4, 0.089), rgb(242, 243, 242),blue ,purple);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
